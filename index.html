@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe-Apps</title>
+<meta name="description" content="VibeNote, VibeView, VibeBird und Vibesert: native Windows-Apps in Rust, Open Source.">
+<meta property="og:title" content="Vibe-Apps">
+<meta property="og:description" content="VibeNote, VibeView, VibeBird and Vibesert: native Windows apps in Rust, open source.">
+<meta property="og:image" content="https://henny263462.github.io/vibe/shots/share.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>
+  let saved = null;
+  try { saved = localStorage.getItem("vibe-language"); } catch {}
+  document.documentElement.lang = saved || (navigator.language.startsWith("de") ? "de" : "en");
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="logo.svg" alt="" width="26" height="26">Vibe</a>
+  <nav>
+    <a href="https://github.com/Henny263462">GitHub</a>
+    <button id="language" type="button"><span lang="de">English</span><span lang="en">Deutsch</span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="start">
+    <h1><span lang="de">Windows-Apps, die zusammengehören</span><span lang="en">Windows apps that belong together</span></h1>
+    <p>
+      <span lang="de">Notizen, PDFs, deine anderen Geräte und die Schule. Jede App läuft für sich, und alle sehen gleich aus. Sie sind nativ in Rust geschrieben, kostenlos und Open Source.</span>
+      <span lang="en">Notes, PDFs, your other devices and school. Each app works on its own, and all of them look alike. They are native, written in Rust, free and open source.</span>
+    </p>
+    <div class="tiles">
+      <a class="tile" href="#vibenote">
+        <img src="logos/vibenote.svg" alt="" width="40" height="40">
+        <strong>VibeNote</strong>
+        <span lang="de">Notizen mit Text und Stift</span>
+        <span lang="en">Notes with text and pen</span>
+      </a>
+      <a class="tile" href="#vibeview">
+        <img src="logos/vibeview.svg" alt="" width="40" height="40">
+        <strong>VibeView</strong>
+        <span lang="de">PDFs lesen und darauf zeichnen</span>
+        <span lang="en">Read PDFs and draw on them</span>
+      </a>
+      <a class="tile" href="#vibebird">
+        <img src="logos/vibebird.svg" alt="" width="40" height="40">
+        <strong>VibeBird</strong>
+        <span lang="de">Deine Geräte aus der Ferne</span>
+        <span lang="en">Your devices from afar</span>
+      </a>
+      <a class="tile" href="#vibesert">
+        <img src="logos/vibesert.svg" alt="" width="40" height="40">
+        <strong>Vibesert</strong>
+        <span lang="de">IServ ohne Browser</span>
+        <span lang="en">IServ without the browser</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="part" id="vibenote">
+    <div>
+      <p class="name"><img src="logos/vibenote.svg" alt="" width="26" height="26">VibeNote</p>
+      <h2><span lang="de">Notizen mit Text und Stift</span><span lang="en">Notes with text and pen</span></h2>
+      <p>
+        <span lang="de">Schreib, zeichne und verlinke auf freien Seiten. Deine Notizen bleiben normale Markdown-Dateien auf deinem Computer.</span>
+        <span lang="en">Write, draw and link on free pages. Your notes stay ordinary Markdown files on your computer.</span>
+      </p>
+      <div class="go">
+        <a class="button" href="https://github.com/Henny263462/vibenote/releases/latest/download/VibeNote-Setup.exe"><span lang="de">Laden</span><span lang="en">Download</span><span class="aside"> VibeNote</span></a>
+        <a class="calm" href="https://henny263462.github.io/vibenote/"><span lang="de">Mehr dazu</span><span lang="en">Learn more</span><span class="aside"> VibeNote</span></a>
+        <a class="calm" href="https://github.com/Henny263462/vibenote"><span lang="de">Quellcode</span><span lang="en">Source</span><span class="aside"> VibeNote</span></a>
+      </div>
+    </div>
+    <picture>
+      <source srcset="shots/vibenote-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/vibenote-light.webp" width="1424" height="745" loading="lazy" alt="Eine Notizseite mit Text, Formeln und einer Zeichnung">
+    </picture>
+  </section>
+
+  <section class="part" id="vibeview">
+    <div>
+      <p class="name"><img src="logos/vibeview.svg" alt="" width="26" height="26">VibeView</p>
+      <h2><span lang="de">PDFs lesen und darauf zeichnen</span><span lang="en">Read PDFs and draw on them</span></h2>
+      <p>
+        <span lang="de">Markier Stellen, füll Formulare aus, unterschreib und ordne Seiten. Alles landet in der PDF selbst, also sehen es auch andere Programme.</span>
+        <span lang="en">Highlight, fill in forms, sign and arrange pages. Everything goes into the PDF itself, so other programs show it too.</span>
+      </p>
+      <div class="go">
+        <a class="button" href="https://github.com/Henny263462/vibeview/releases/latest/download/VibeView-Setup.exe"><span lang="de">Laden</span><span lang="en">Download</span><span class="aside"> VibeView</span></a>
+        <a class="calm" href="https://henny263462.github.io/vibeview/"><span lang="de">Mehr dazu</span><span lang="en">Learn more</span><span class="aside"> VibeView</span></a>
+        <a class="calm" href="https://github.com/Henny263462/vibeview"><span lang="de">Quellcode</span><span lang="en">Source</span><span class="aside"> VibeView</span></a>
+      </div>
+    </div>
+    <picture>
+      <source srcset="shots/vibeview-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/vibeview-light.webp" width="1424" height="745" loading="lazy" alt="Eine PDF mit Handschrift und Markierung">
+    </picture>
+  </section>
+
+  <section class="part" id="vibebird">
+    <div>
+      <p class="name"><img src="logos/vibebird.svg" alt="" width="26" height="26">VibeBird</p>
+      <h2><span lang="de">Deine Geräte aus der Ferne</span><span lang="en">Your devices from afar</span></h2>
+      <p>
+        <span lang="de">Hol dir Bildschirm, Konsole und Dateien deiner PCs und Server über dein eigenes NetBird-Netz. Gibt es auch fürs iPhone.</span>
+        <span lang="en">Get the screen, console and files of your PCs and servers over your own NetBird network. Also available for the iPhone.</span>
+      </p>
+      <div class="go">
+        <a class="button" href="https://github.com/Henny263462/VibeBird/releases/latest/download/VibeBird-Setup.exe"><span lang="de">Laden</span><span lang="en">Download</span><span class="aside"> VibeBird</span></a>
+        <a class="calm" href="https://henny263462.github.io/VibeBird/"><span lang="de">Mehr dazu</span><span lang="en">Learn more</span><span class="aside"> VibeBird</span></a>
+        <a class="calm" href="https://github.com/Henny263462/VibeBird"><span lang="de">Quellcode</span><span lang="en">Source</span><span class="aside"> VibeBird</span></a>
+      </div>
+    </div>
+    <img class="shot" src="shots/vibebird.webp" width="1060" height="720" loading="lazy" alt="Die Liste der Geräte mit ihrer Verbindung">
+  </section>
+
+  <section class="part" id="vibesert">
+    <div>
+      <p class="name"><img src="logos/vibesert.svg" alt="" width="26" height="26">Vibesert</p>
+      <h2><span lang="de">IServ ohne Browser</span><span lang="en">IServ without the browser</span></h2>
+      <p>
+        <span lang="de">Aufgaben, E-Mails, Termine und Dateien deiner Schule in einem Fenster. Die App ist noch jung und wächst Modul für Modul.</span>
+        <span lang="en">The tasks, e-mails, events and files of your school in one window. The app is still young and grows module by module.</span>
+      </p>
+      <div class="go">
+        <a class="button" href="https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert-Setup.exe"><span lang="de">Laden</span><span lang="en">Download</span><span class="aside"> Vibesert</span></a>
+        <a class="calm" href="https://henny263462.github.io/vibesert/"><span lang="de">Mehr dazu</span><span lang="en">Learn more</span><span class="aside"> Vibesert</span></a>
+        <a class="calm" href="https://github.com/Henny263462/vibesert"><span lang="de">Quellcode</span><span lang="en">Source</span><span class="aside"> Vibesert</span></a>
+      </div>
+    </div>
+    <picture>
+      <source srcset="shots/vibesert-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/vibesert-light.webp" width="1424" height="745" loading="lazy" alt="Die Startseite mit Aufgaben, E-Mails und Terminen">
+    </picture>
+  </section>
+
+  <section class="part even">
+    <div>
+      <h2><span lang="de">Installieren</span><span lang="en">Install</span></h2>
+      <p>
+        <span lang="de">Du brauchst Windows 10 oder 11. Beim ersten Start kann Windows warnen, weil die Dateien nicht signiert sind. Klick dann auf „Weitere Informationen“ und „Trotzdem ausführen“, wenn du ihnen vertraust.</span>
+        <span lang="en">You need Windows 10 or 11. Windows may warn on the first start because the files are not signed. If you trust them, click “More info” and then “Run anyway”.</span>
+      </p>
+    </div>
+    <div>
+      <h2><span lang="de">Aktuell bleiben</span><span lang="en">Stay up to date</span></h2>
+      <p>
+        <span lang="de">Alle Apps laden neue Versionen selbst. In VibeNote, VibeView und Vibesert kannst du auch den Dev-Kanal wählen, dann bekommst du jede Änderung sofort.</span>
+        <span lang="en">All apps load new versions by themselves. In VibeNote, VibeView and Vibesert you can also choose the dev channel and get every change right away.</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>
+    <span lang="de">Unabhängige Projekte, die nicht zu NetBird oder zur IServ GmbH gehören. Lizenz: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Quellcode dieser Seite</a>.</span>
+    <span lang="en">Independent projects, not affiliated with NetBird or IServ GmbH. License: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Source of this page</a>.</span>
+  </p>
+</footer>
+<script>
+  document.getElementById("language").addEventListener("click", () => {
+    const next = document.documentElement.lang === "de" ? "en" : "de";
+    document.documentElement.lang = next;
+    try { localStorage.setItem("vibe-language", next); } catch {}
+  });
+</script>
+</body>
+</html>
