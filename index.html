@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vibe-Apps</title>
-<meta name="description" content="VibeNote, VibeView, VibeBird und Vibesert: native Windows-Apps in Rust, Open Source.">
+<meta name="description" content="VibeNote, VibeView, VibeBook, VibeBird und Vibesert: native Windows-Apps in Rust, Open Source.">
 <meta property="og:title" content="Vibe-Apps">
-<meta property="og:description" content="VibeNote, VibeView, VibeBird and Vibesert: native Windows apps in Rust, open source.">
+<meta property="og:description" content="VibeNote, VibeView, VibeBook, VibeBird and Vibesert: native Windows apps in Rust, open source.">
 <meta property="og:image" content="https://henny263462.github.io/vibe/shots/share.png">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
@@ -29,8 +29,8 @@
   <section class="start">
     <h1><span lang="de">Windows-Apps, die zusammengehören</span><span lang="en">Windows apps that belong together</span></h1>
     <p>
-      <span lang="de">Notizen, PDFs, deine anderen Geräte und die Schule. Jede App läuft für sich, und alle sehen gleich aus. Sie sind nativ in Rust geschrieben, kostenlos und Open Source.</span>
-      <span lang="en">Notes, PDFs, your other devices and school. Each app works on its own, and all of them look alike. They are native, written in Rust, free and open source.</span>
+      <span lang="de">Notizen, PDFs, Schulbücher, deine anderen Geräte und IServ. Jede App läuft für sich, und alle sehen gleich aus. Sie sind nativ in Rust geschrieben, kostenlos und Open Source.</span>
+      <span lang="en">Notes, PDFs, school books, your other devices and IServ. Each app works on its own, and all of them look alike. They are native, written in Rust, free and open source.</span>
     </p>
     <div class="tiles">
       <a class="tile" href="#vibenote">
@@ -44,6 +44,12 @@
         <strong>VibeView</strong>
         <span lang="de">PDFs lesen und darauf zeichnen</span>
         <span lang="en">Read PDFs and draw on them</span>
+      </a>
+      <a class="tile" href="#vibebook">
+        <img src="logos/vibebook.svg" alt="" width="40" height="40">
+        <strong>VibeBook</strong>
+        <span lang="de">Alle Schulbücher in einem Regal</span>
+        <span lang="en">All school books on one shelf</span>
       </a>
       <a class="tile" href="#vibebird">
         <img src="logos/vibebird.svg" alt="" width="40" height="40">
@@ -100,6 +106,26 @@
     </picture>
   </section>
 
+  <section class="part" id="vibebook">
+    <div>
+      <p class="name"><img src="logos/vibebook.svg" alt="" width="26" height="26">VibeBook</p>
+      <h2><span lang="de">Alle Schulbücher in einem Regal</span><span lang="en">All school books on one shelf</span></h2>
+      <p>
+        <span lang="de">Jedes Fach bekommt ein Buch, und ein Klick darauf öffnet die richtige App: Klett Lernen, Cornelsen Offline Lernen oder BiBox. Die Bücher selbst liest du weiter dort.</span>
+        <span lang="en">Every subject gets a book, and a click on it opens the right app: Klett Lernen, Cornelsen Offline Lernen or BiBox. You still read the books themselves there.</span>
+      </p>
+      <div class="go">
+        <a class="button" href="https://github.com/Henny263462/vibebook/releases/latest/download/VibeBook-Setup.exe"><span lang="de">Laden</span><span lang="en">Download</span><span class="aside"> VibeBook</span></a>
+        <a class="calm" href="https://henny263462.github.io/vibebook/"><span lang="de">Mehr dazu</span><span lang="en">Learn more</span><span class="aside"> VibeBook</span></a>
+        <a class="calm" href="https://github.com/Henny263462/vibebook"><span lang="de">Quellcode</span><span lang="en">Source</span><span class="aside"> VibeBook</span></a>
+      </div>
+    </div>
+    <picture>
+      <source srcset="shots/vibebook-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/vibebook-light.webp" width="1424" height="745" loading="lazy" alt="Ein Regal mit einem Buch für jedes Fach">
+    </picture>
+  </section>
+
   <section class="part" id="vibebird">
     <div>
       <p class="name"><img src="logos/vibebird.svg" alt="" width="26" height="26">VibeBird</p>
@@ -148,8 +174,8 @@
     <div>
       <h2><span lang="de">Aktuell bleiben</span><span lang="en">Stay up to date</span></h2>
       <p>
-        <span lang="de">Alle Apps laden neue Versionen selbst. In VibeNote, VibeView und Vibesert kannst du auch den Dev-Kanal wählen, dann bekommst du jede Änderung sofort.</span>
-        <span lang="en">All apps load new versions by themselves. In VibeNote, VibeView and Vibesert you can also choose the dev channel and get every change right away.</span>
+        <span lang="de">Alle Apps laden neue Versionen selbst. In allen außer VibeBird kannst du auch den Dev-Kanal wählen, dann bekommst du jede Änderung sofort.</span>
+        <span lang="en">All apps load new versions by themselves. In all of them except VibeBird you can also choose the dev channel and get every change right away.</span>
       </p>
     </div>
   </section>
@@ -157,8 +183,8 @@
 
 <footer>
   <p>
-    <span lang="de">Unabhängige Projekte, die nicht zu NetBird oder zur IServ GmbH gehören. Lizenz: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Quellcode dieser Seite</a>.</span>
-    <span lang="en">Independent projects, not affiliated with NetBird or IServ GmbH. License: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Source of this page</a>.</span>
+    <span lang="de">Unabhängige Projekte, die nicht zu NetBird, Klett, Cornelsen, Westermann oder zur IServ GmbH gehören. Lizenz: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Quellcode dieser Seite</a>.</span>
+    <span lang="en">Independent projects, not affiliated with NetBird, Klett, Cornelsen, Westermann or IServ GmbH. License: AGPL-3.0. <a href="https://github.com/Henny263462/vibe">Source of this page</a>.</span>
   </p>
 </footer>
 <script>

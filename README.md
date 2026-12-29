@@ -6,6 +6,7 @@
 | --- | --- |
 | [VibeNote](https://github.com/Henny263462/vibenote) | Notes with text and pen |
 | [VibeView](https://github.com/Henny263462/vibeview) | Read PDFs and draw on them |
+| [VibeBook](https://github.com/Henny263462/vibebook) | All school books on one shelf |
 | [VibeBird](https://github.com/Henny263462/VibeBird) | Your devices from afar, over your own NetBird network |
 | [Vibesert](https://github.com/Henny263462/vibesert) | IServ without the browser |
 
